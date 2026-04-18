@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+
+# Editor / IDE
+.vscode/
+.idea/
+
+# Claude Code local settings
+.claude/
+
+# Local notes / scratch state
+.remember/
+
+# Firebase build cache
+.firebase/
+
+# Excluded per-repo assets
+Azri Flashcards.zip
+design_bundle/
+landing/assets/_originals/
+
+# Node (in case any tooling is added later)
+node_modules/
+npm-debug.log
+yarn-debug.log
+yarn-error.log
