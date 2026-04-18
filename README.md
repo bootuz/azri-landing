@@ -19,15 +19,6 @@ App Store: <https://apps.apple.com/app/azri-flashcards/id1625870857>
   <img src="landing/assets/screen-library.webp"  alt="Library"              width="180" />
 </p>
 
-## Stack
-
-Single static HTML page. No build step, no framework.
-
-- **Hosting:** Firebase Hosting (`simpleanki` site in the `simple-anki-166ea` project)
-- **Analytics:** Firebase Analytics / GA4
-- **Assets:** WebP for screenshots (1200px wide, q=82), PNG for favicon/icon
-- **Fonts:** Inter via Google Fonts (preconnect + display=swap)
-
 ## Layout
 
 ```
